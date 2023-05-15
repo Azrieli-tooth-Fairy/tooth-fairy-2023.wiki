@@ -1,0 +1,1 @@
+The purpose of our project is to create a system that will help the association to schedule appointments for the young clients for all 3 clinics and submit Shift placements.
