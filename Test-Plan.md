@@ -17,6 +17,7 @@ Here were going to show our test plan.
     <tr>
       <td>TC001</td>
       <td>Successful Registration</td>
+      <td>User is on the registration page.</td>
       <td>
         <ol>
           <li>Enter valid user information in all required fields.</li>
@@ -25,6 +26,7 @@ Here were going to show our test plan.
           <li>Attempt to log in using the registered credentials.</li>
         </ol>
       </td>
+      <td>Valid user details (name, email, password)</td>
       <td>The user should be able to successfully register and log in using the registered credentials.</td>
       <td></td>
       <td></td>
@@ -32,40 +34,31 @@ Here were going to show our test plan.
     <tr>
       <td>TC002</td>
       <td>Registration with Invalid Email</td>
+      <td>User is on the registration page.</td>
       <td>
         <ol>
           <li>Enter an invalid email address in the email field.</li>
           <li>Submit the registration form.</li>
         </ol>
       </td>
+      <td>Invalid email address</td>
       <td>The system should display an error message indicating that the email address is invalid.</td>
       <td></td>
       <td></td>
     </tr>
     <tr>
       <td>TC003</td>
-      <td>Registration with Password Mismatch</td>
+      <td>Registration to emergency clinic</td>
+      <td>User is on the clinic booking page.</td>
       <td>
         <ol>
-          <li>Enter a password in the password field.</li>
-          <li>Enter a different password in the confirm password field.</li>
-          <li>Submit the registration form.</li>
+          <li>User fill in the required fields.</li>
+          <li>The request was sent to the clinic manager for approval.</li>
+          <li>Clinic manager approved the request.</li>
         </ol>
       </td>
-      <td>The system should display an error message indicating that the passwords do not match.</td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>TC004</td>
-      <td>Registration with Existing Email</td>
-      <td>
-        <ol>
-          <li>Enter an email address that is already registered in the email field.</li>
-          <li>Submit the registration form.</li>
-        </ol>
-      </td>
-      <td>The system should display an error message indicating that the email address is already in use.</td>
+      <td>Patient details.</td>
+      <td>Clinic manager got a request mail and approved the request.</td>
       <td></td>
       <td></td>
     </tr>
