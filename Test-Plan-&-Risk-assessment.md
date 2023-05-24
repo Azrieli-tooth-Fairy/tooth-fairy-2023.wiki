@@ -5,7 +5,9 @@ Here were going to show our test plan.
     <tr>
       <th>Test Case ID</th>
       <th>Test Case Description</th>
+      <th>Pre-Conditions</th>
       <th>Test Steps</th>
+      <th>Test Data (inputs)</th>
       <th>Expected Result</th>
       <th>Actual Result</th>
       <th>Pass/Fail</th>
